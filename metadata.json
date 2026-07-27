@@ -1,0 +1,6 @@
+{
+  "name": "Campus Connect",
+  "description": "Academic collaboration platform integrated with CAP portal featuring Slack-like channels, 3D AutoCAD campus navigation & faculty locator, HOD grievance portal, rapid amenity dispatching, E2E encryption, and offline sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
